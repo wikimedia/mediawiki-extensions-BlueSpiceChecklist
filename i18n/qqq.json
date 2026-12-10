@@ -47,7 +47,6 @@
 	"bs-checklist-summary-unchecked": "Edit summary when unchecking a checkbox\nParameters:\n* $1 - number of the checkbox",
 	"bs-checklist-summary-changed": "Edit summary when changing the value of a select box\nParameters:\n* $1 - number of the select box\n* $2 - selected value",
 	"bs-checklist-update-list": "Edit summary about updating checklist",
-	"apihelp-bs-checklist-available-options-store-summary": "Describes the API endpoint that stores available options of checklist\n{{doc-apihelp-summary|bs-checklist-available-options-store}}",
 	"apihelp-bs-checklist-template-store-summary": "Describes the API endpoint that stores checklist templates\n{{doc-apihelp-summary|bs-checklist-template-store}}",
 	"apihelp-bs-checklist-tasks-summary": "Describes the API endpoint that handles checklist tasks\n{{doc-apihelp-summary|bs-checklist-tasks}}",
 	"bs-tag-checklist": "Name of the descriptor used in [[Special:UsageTracker|Special:UsageTracker]] output",
