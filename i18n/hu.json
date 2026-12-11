@@ -39,7 +39,6 @@
 	"bs-checklist-summary-unchecked": "#$1 jelölőnégyzet nincs bejelölve",
 	"bs-checklist-summary-changed": "A(z) „$2” érték kiválasztva a(z) $1. kiválasztódobozban",
 	"bs-checklist-update-list": "Frissített lista",
-	"apihelp-bs-checklist-available-options-store-summary": "Listázza az összes elérhető ellenőrzőlista-sablon opciót. Lehetővé teszi a rendezést, szűrést és lapozást. ExtJS Store paramétereket valósít meg.",
 	"apihelp-bs-checklist-template-store-summary": "Listázza az összes érvényes ellenőrzőlista-forrásként szolgáló sablont. Lehetővé teszi a rendezést, szűrést és lapozást. ExtJS Store paramétereket valósít meg.",
 	"apihelp-bs-checklist-tasks-summary": "Műveleteket biztosít az ellenőrzőlista bővítményhez",
 	"bs-tag-checklist": "az ellenőrzőlista címke",
