@@ -27,5 +27,12 @@
 	"log-name-bs-checklist": "سم‌کتنې‌بکس يادښت",
 	"log-description-bs-checklist": "د مخونو سم‌کتنې‌بکسونو کې د بدلونونو يادښت",
 	"log-show-hide-bs-checklist": "د $1 سم‌کتنې‌بکس يادښت",
-	"logeventslist-bs-checklist-log": "سم‌کتنې‌بکس يادښت"
+	"logeventslist-bs-checklist-log": "سم‌کتنې‌بکس يادښت",
+	"logentry-bs-checklist-checked": "$1 په $3 مخ کې د #$4 خوښن‌بکس {{GENDER:$2|سم‌کتنه وکړه}}",
+	"logentry-bs-checklist-unchecked": "$1 په $3 مخ کې د #$4 خوښن‌بکس {{GENDER:$2|له سم‌کتنې وويست}}",
+	"bs-checklist-ve-checklistinspector-title": "سم‌کتنې لړليک",
+	"tag-bs-checklist-change": "سم‌کتنې لړليک بدلول",
+	"prefs-checklist": "سم‌کتنې لړليک",
+	"prefs-checklist-sesp-alias": "سم‌کتنې لړليک",
+	"bs-checklist-droplet-checklist-name": "سم‌کتنې لړليک"
 }
